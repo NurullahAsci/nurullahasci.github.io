@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Gizlilik Politikası · Döner Kralı: Seyyar Tezgah</title>
-<meta name="description" content="Döner Kralı: Seyyar Tezgah oyununun gizlilik politikası: oyun kişisel bilgi toplamaz, ilerleme yalnızca telefonda durur, reklam ve analiz aracı yok.">
+<meta name="description" content="Döner Kralı: Seyyar Tezgah oyununun gizlilik politikası: ilerleme telefonda durur, 1.0.1 sürümünden itibaren Google Analytics for Firebase ile ölçüm, reklam yok.">
 <link rel="canonical" href="https://nurullahasci.github.io/doner-krali/gizlilik/">
 <meta name="theme-color" content="#F6F4EF" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0D1117" media="(prefers-color-scheme: dark)">
@@ -135,7 +135,7 @@
         <img src="https://nurullahasci.github.io/img/doner-krali-simge.png" alt="" width="64" height="64">
         <div>
           <h1>Gizlilik Politikası</h1>
-          <p class="tarih">Döner Kralı: Seyyar Tezgah · Son güncelleme: 29 Kasım 2026</p>
+          <p class="tarih">Döner Kralı: Seyyar Tezgah · Son güncelleme: 12 Aralık 2026</p>
         </div>
       </div>
 
@@ -144,9 +144,10 @@
       <div class="ozet">
         <h2>Kısaca</h2>
         <ul>
-          <li>Oyun hiçbir kişisel bilgi toplamaz; bize ya da başkasına bilgi göndermez, kimseyle paylaşmaz.</li>
           <li>İlerlemen (hangi gündesin, kasan, güven puanın, aldığın geliştirmeler) yalnızca telefonunda durur.</li>
-          <li>Oyunda reklam, kullanım ölçümü (analiz aracı) ve uygulama içi satın alma yok. Oynamak için internet gerekmez.</li>
+          <li>1.0.1 sürümünden itibaren oyunun nasıl oynandığını Google Analytics for Firebase ile ölçeriz: hangi güne gelindiğini, günlerin nasıl geçtiğini, hangi geliştirmelerin alındığını. Bu Google hizmeti uygulama örneği kimliği ve kullanım bilgisi toplar; reklam kimliği toplanmaz.</li>
+          <li>Oyunda reklam ve uygulama içi satın alma yok. Oynamak için internet gerekmez.</li>
+          <li>Bilgilerini satmayız.</li>
         </ul>
       </div>
 
@@ -157,25 +158,47 @@
         <li>Güven ve risk puanların</li>
         <li>Aldığın geliştirmeler (çırak, elektrikli bıçak, termostatlı ocak gibi)</li>
         <li>Bugüne kadar kaç müşteriye servis yaptığın</li>
+        <li>Puan penceresinin en son ne zaman ve kaç kez istendiği</li>
       </ul>
-      <p>Bu bilgiler bize ya da başkasına gönderilmez. Oyundaki <span class="yol">Baştan</span> düğmesi, oyunu silmek ya da uygulama verisini temizlemek hepsini siler. Telefonunda Google yedeklemesi açıksa Android bu bilgileri senin Google hesabındaki yedeğe alabilir ve oyunu yeniden kurduğunda geri yükleyebilir; o yedek senin hesabındadır, bizim erişimimiz yoktur.</p>
+      <p>Bu bilgiler bize ya da başkasına gönderilmez. Oyundaki <span class="yol">Baştan</span> düğmesi ilerlemeni siler; oyunu silmek ya da uygulama verisini temizlemek hepsini siler. Telefonunda Google yedeklemesi açıksa Android bu bilgileri senin Google hesabındaki yedeğe alabilir ve oyunu yeniden kurduğunda geri yükleyebilir; o yedek senin hesabındadır, bizim erişimimiz yoktur.</p>
+
+      <h2>Google'a giden bilgiler</h2>
+      <h3>Kullanım istatistiği (Google Analytics for Firebase)</h3>
+      <p>1.0.1 sürümünden itibaren oyunu geliştirmek için şu olayları sayarız:</p>
+      <ul>
+        <li><strong>Gün başladı:</strong> kaçıncı gün olduğu ve sabah kartında ne seçildiği</li>
+        <li><strong>Gün bitti:</strong> kaçıncı gün olduğu, günün kârı ve hedefi, hedefin tutup tutmadığı, kaç müşteriye servis yapıldığı, kaç müşterinin kızıp gittiği, kaç kestirmenin fark edildiği, güven ve risk puanı, alınmış geliştirme sayısı, gazete olayı çıkıp çıkmadığı</li>
+        <li><strong>Geliştirme alındı:</strong> hangisi, fiyatı, kaçıncı günde</li>
+        <li><strong>Baştan başlandı:</strong> kaçıncı günde</li>
+        <li><strong>Puan penceresi istendi:</strong> kaçıncı kez, kaçıncı günde, Google Play'in pencereyi gösterip gösteremediği</li>
+      </ul>
+      <p>Analytics bunlarla birlikte uygulama örneği kimliği, cihaz modeli, işletim sistemi, uygulama sürümü, oyunun ne zaman ve ne kadar süre açık kaldığı ve IP adresinden çıkarılan yaklaşık konumu (ülke, şehir) toplar. Reklam kimliği ve Android kimliği toplanmaz. İsmin ya da seni doğrudan tanıtan bir bilgi gönderilmez. Ayrıntılı kayıtlar Google Analytics'te en fazla 14 ay saklanır; raporlar toplu hâlde kalır. 1.0.0 sürümünde ölçüm yoktur.</p>
+      <p>Google'ın bu bilgileri nasıl kullandığı: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Gizlilik Politikası</a> ve <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">Google, iş ortaklarının uygulamalarını kullandığınızda verileri nasıl kullanır</a>. Bilgiler Google'a şifreli bağlantıyla (TLS) gider ve Türkiye dışındaki sunucularda işlenebilir.</p>
 
       <h2>Telefonunda kullanılan özellikler</h2>
       <ul>
         <li><strong>Titreşim:</strong> Kesme ve servis gibi anları hissettirmek için.</li>
         <li><strong>Ses:</strong> Oyun sesleri ve müzik çalınır. Mikrofon kullanılmaz, ses kaydedilmez.</li>
+        <li><strong>Puan penceresi:</strong> Hedefin tuttuğu bir günün akşamında Google Play'in kendi değerlendirme penceresi açılabilir (3. günden itibaren, en az iki hafta arayla). Verdiğin puan ve yazdığın yorum doğrudan Google Play'e gider; oyun onları göremez.</li>
         <li>Oyun kameraya, konuma, rehbere, fotoğraflarına ya da dosyalarına erişmez.</li>
         <li>Oyundaki <span class="yol">Gizlilik politikası</span> bağlantısı bu sayfayı telefonunun tarayıcısında açar.</li>
       </ul>
 
       <h2>Reklam ve satın alma</h2>
-      <p>Bu sürümde reklam ve uygulama içi satın alma yok. İleride reklam eklenirse bu sayfa, o güncelleme yayımlanmadan önce yenilenir ve hangi sürümden itibaren geçerli olduğu yazılır.</p>
+      <p>Oyunda reklam ve uygulama içi satın alma yok. İleride reklam eklenirse bu sayfa, o güncelleme yayımlanmadan önce yenilenir ve hangi sürümden itibaren geçerli olduğu yazılır.</p>
+
+      <h2>Seçeneklerin</h2>
+      <ul>
+        <li>İlerlemeni silmek: oyunda <span class="yol">Baştan</span> düğmesi.</li>
+        <li>Oyunu silmek, telefondaki bütün verilerini siler.</li>
+        <li>Google Analytics'teki kayıtlarla ilgili bir isteğin varsa bize e-postayla yazabilirsin.</li>
+      </ul>
 
       <h2>Çocuklar</h2>
-      <p>Oyun hiç kimseden kişisel bilgi toplamaz; buna 13 yaşından küçük çocuklar da dahildir.</p>
+      <p>Oyun 13 yaşından küçük çocuklar için tasarlanmadı. Bilerek çocuklardan kişisel bilgi toplamayız.</p>
 
       <h2>KVKK kapsamındaki hakların</h2>
-      <p>Veri sorumlusu: Nurullah Aşcı, <a href="mailto:nurullahasci96@gmail.com">nurullahasci96@gmail.com</a>. Oyun kişisel veri işlemez ve telefonundaki bilgilere bizim erişimimiz yoktur. 6698 sayılı Kişisel Verilerin Korunması Kanunu'ndaki hakların ya da bu politikayla ilgili soruların için bize e-postayla yazabilirsin.</p>
+      <p>Veri sorumlusu: Nurullah Aşcı, <a href="mailto:nurullahasci96@gmail.com">nurullahasci96@gmail.com</a>. 6698 sayılı Kişisel Verilerin Korunması Kanunu'nun 11. maddesindeki hakların (bilgi isteme, düzeltme, silme, itiraz) için bize e-postayla yazabilirsin. Telefonunda kalan bilgilere bizim erişimimiz yok; Google'daki kayıtlar için bize yazabilirsin.</p>
 
       <h2>Değişiklikler</h2>
       <p>Bu politika değişirse bu sayfa güncellenir ve üstteki tarih değişir.</p>
@@ -187,16 +210,17 @@
     <section id="en" class="dil" lang="en">
       <p class="dil-etiketi">English</p>
       <h1>Privacy Policy</h1>
-      <p class="tarih">Döner Kralı: Seyyar Tezgah · Last updated: 29 November 2026</p>
+      <p class="tarih">Döner Kralı: Seyyar Tezgah · Last updated: 12 December 2026</p>
 
       <p class="giris-metni">This policy explains what information the game Döner Kralı: Seyyar Tezgah uses and how. The game has no accounts; we do not ask for your name, email address or phone number. We do not run any servers.</p>
 
       <div class="ozet">
         <h2>In short</h2>
         <ul>
-          <li>The game does not collect any personal information; it sends nothing to us or anyone else and shares nothing.</li>
           <li>Your progress (which day you are on, your cash, your trust score, the upgrades you bought) stays on your phone only.</li>
-          <li>The game has no ads, no usage measurement (analytics) and no in-app purchases. You do not need an internet connection to play.</li>
+          <li>From version 1.0.1 we measure how the game is played with Google Analytics for Firebase: which day players reach, how their days go, which upgrades they buy. This Google service collects an app instance ID and usage information; the advertising ID is not collected.</li>
+          <li>The game has no ads and no in-app purchases. You do not need an internet connection to play.</li>
+          <li>We do not sell your information.</li>
         </ul>
       </div>
 
@@ -207,25 +231,47 @@
         <li>Your trust and risk scores</li>
         <li>The upgrades you bought (such as the apprentice, the electric knife or the thermostat grill)</li>
         <li>How many customers you have served so far</li>
+        <li>When and how many times the rating window was requested</li>
       </ul>
-      <p>None of this is sent to us or anyone else. The game's <span class="yol">Baştan</span> (start over) button, uninstalling the game or clearing its data deletes it all. If Google backup is turned on on your phone, Android may include this data in the backup in your Google account and restore it when you reinstall the game; that backup is in your account and we cannot access it.</p>
+      <p>None of this is sent to us or anyone else. The game's <span class="yol">Baştan</span> (start over) button deletes your progress; uninstalling the game or clearing its data deletes it all. If Google backup is turned on on your phone, Android may include this data in the backup in your Google account and restore it when you reinstall the game; that backup is in your account and we cannot access it.</p>
+
+      <h2>Information sent to Google</h2>
+      <h3>Usage statistics (Google Analytics for Firebase)</h3>
+      <p>From version 1.0.1, to improve the game we count these events:</p>
+      <ul>
+        <li><strong>Day started:</strong> which day it is and what was chosen on the morning card</li>
+        <li><strong>Day ended:</strong> which day it was, the day's profit and target, whether the target was met, how many customers were served, how many left angry, how many shortcuts were noticed, the trust and risk scores, the number of upgrades owned, whether a newspaper event happened</li>
+        <li><strong>Upgrade bought:</strong> which one, its price, on which day</li>
+        <li><strong>Started over:</strong> on which day</li>
+        <li><strong>Rating window requested:</strong> for which time, on which day, whether Google Play could show the window</li>
+      </ul>
+      <p>With these, Analytics collects an app instance ID, device model, operating system, app version, when and for how long the game was open, and an approximate location (country, city) derived from your IP address. The advertising ID and the Android ID are not collected. Nothing that identifies you directly, such as your name, is sent. Detailed records are kept in Google Analytics for at most 14 months; reports stay in aggregate form. Version 1.0.0 has no measurement.</p>
+      <p>How Google uses this information: <a href="https://policies.google.com/privacy?hl=en" target="_blank" rel="noopener">Google Privacy Policy</a> and <a href="https://policies.google.com/technologies/partner-sites?hl=en" target="_blank" rel="noopener">How Google uses information from sites or apps that use its services</a>. Data travels to Google over an encrypted connection (TLS) and may be processed on servers outside Turkey.</p>
 
       <h2>Features used on your phone</h2>
       <ul>
         <li><strong>Vibration:</strong> to let you feel moments such as cutting and serving.</li>
         <li><strong>Sound:</strong> game sounds and music are played. The microphone is not used and nothing is recorded.</li>
+        <li><strong>Rating window:</strong> on the evening of a day whose target was met, Google Play's own rating window may open (from day 3, at least two weeks apart). The rating and review you give go straight to Google Play; the game cannot see them.</li>
         <li>The game does not access your camera, location, contacts, photos or files.</li>
         <li>The <span class="yol">Gizlilik politikası</span> link in the game opens this page in your phone's browser.</li>
       </ul>
 
       <h2>Ads and purchases</h2>
-      <p>This version has no ads and no in-app purchases. If ads are added later, this page will be updated before that update is released, stating from which version they apply.</p>
+      <p>The game has no ads and no in-app purchases. If ads are added later, this page will be updated before that update is released, stating from which version they apply.</p>
+
+      <h2>Your choices</h2>
+      <ul>
+        <li>Delete your progress: the <span class="yol">Baştan</span> button in the game.</li>
+        <li>Uninstalling the game deletes all of its data on your phone.</li>
+        <li>For any request about the records in Google Analytics, email us.</li>
+      </ul>
 
       <h2>Children</h2>
-      <p>The game does not collect personal information from anyone, including children under 13.</p>
+      <p>The game is not designed for children under 13. We do not knowingly collect personal information from children.</p>
 
       <h2>Your rights</h2>
-      <p>Controller: Nurullah Aşcı, <a href="mailto:nurullahasci96@gmail.com">nurullahasci96@gmail.com</a>. The game does not process personal data and we cannot access the information on your phone. You can email us to exercise your rights under Turkish data protection law (KVKK, Law No. 6698) or the GDPR, or with any question about this policy.</p>
+      <p>Controller: Nurullah Aşcı, <a href="mailto:nurullahasci96@gmail.com">nurullahasci96@gmail.com</a>. You can email us to exercise your rights under Turkish data protection law (KVKK, Law No. 6698, Article 11) or the GDPR: access, correction, deletion and objection. We cannot access the information on your phone; for Google's records, write to us.</p>
 
       <h2>Changes</h2>
       <p>If this policy changes, this page is updated and the date at the top changes.</p>
